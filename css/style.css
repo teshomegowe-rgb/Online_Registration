@@ -1,0 +1,502 @@
+/* =========================
+   GENERAL STYLING
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f7fb;
+    color: #333;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: #2563eb;
+}
+
+a:hover {
+    color: #1e40af;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+header {
+    background-color: #1e3a8a;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+header p {
+    font-size: 15px;
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+
+nav {
+    background-color: #1e293b;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+nav a:hover {
+    color: #93c5fd;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+    background: linear-gradient(135deg, #2563eb, #1e3a8a);
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    max-width: 700px;
+    margin: 0 auto 25px;
+}
+
+.hero .btn {
+    display: inline-block;
+    background-color: white;
+    color: #1e3a8a;
+    padding: 12px 25px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.hero .btn:hover {
+    background-color: #dbeafe;
+}
+
+/* =========================
+   SERVICES SECTION
+========================= */
+
+.services {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.services h2 {
+    font-size: 30px;
+    margin-bottom: 30px;
+    color: #1e3a8a;
+}
+
+.service-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.service-card {
+    background-color: white;
+    width: 250px;
+    padding: 30px 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.service-card h3 {
+    color: #1e3a8a;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    margin-bottom: 15px;
+}
+
+.service-card a {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 5px;
+}
+
+.service-card a:hover {
+    background-color: #1e40af;
+}
+
+/* =========================
+   ABOUT SECTION
+========================= */
+
+#about {
+    background-color: white;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+#about h2 {
+    color: #1e3a8a;
+    margin-bottom: 20px;
+}
+
+#about p {
+    max-width: 800px;
+    margin: auto;
+}
+
+/* =========================
+   CONTACT SECTION
+========================= */
+
+#contact {
+    padding: 50px 20px;
+    text-align: center;
+    background-color: #f4f7fb;
+}
+
+#contact h2 {
+    color: #1e3a8a;
+    margin-bottom: 15px;
+}
+
+/* =========================
+   REGISTRATION FORM
+========================= */
+
+.registration-form {
+    background-color: white;
+    width: 90%;
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.registration-form h2 {
+    text-align: center;
+    color: #1e3a8a;
+    margin-bottom: 25px;
+    font-size: 28px;
+}
+
+.registration-form form {
+    display: flex;
+    flex-direction: column;
+}
+
+.registration-form label {
+    font-weight: bold;
+    margin-bottom: 7px;
+    margin-top: 12px;
+}
+
+.registration-form input,
+.registration-form select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 16px;
+    outline: none;
+    transition: border 0.3s, box-shadow 0.3s;
+}
+
+.registration-form input:focus,
+.registration-form select:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 5px rgba(37, 99, 235, 0.3);
+}
+
+.registration-form button {
+    margin-top: 25px;
+    padding: 14px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.registration-form button:hover {
+    background-color: #1e40af;
+}
+
+.registration-form p {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.registration-form p a {
+    font-weight: bold;
+}
+
+/* =========================
+   SUCCESS MESSAGE
+========================= */
+
+.success {
+    color: #166534;
+    background-color: #dcfce7;
+    padding: 12px;
+    border-radius: 6px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+/* =========================
+   ERROR MESSAGE
+========================= */
+
+.error {
+    color: #991b1b;
+    background-color: #fee2e2;
+    padding: 12px;
+    border-radius: 6px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+/* =========================
+   GENERAL BUTTON
+========================= */
+
+button,
+.btn {
+    cursor: pointer;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background-color: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 768px) {
+
+    header h1 {
+        font-size: 23px;
+    }
+
+    nav a {
+        margin: 8px;
+    }
+
+    .hero {
+        padding: 50px 15px;
+    }
+
+    .hero h2 {
+        font-size: 28px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .service-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .service-card {
+        width: 90%;
+        max-width: 400px;
+    }
+
+    .registration-form {
+        padding: 25px 20px;
+        margin: 30px auto;
+    }
+}
+
+.course-card {
+    background: white;
+    border: 1px solid #ddd;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.course-card h2 {
+    color: #123456;
+    text-align: left;
+}
+
+.dashboard-links a {
+    display: block;
+    margin: 15px 0;
+    padding: 12px;
+    background: #123456;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 5px;
+}
+.login-container {
+    width: 90%;
+    max-width: 450px;
+    margin: 80px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.login-container h1 {
+    text-align: center;
+    color: #123456;
+}
+
+.login-container p {
+    text-align: center;
+}
+
+.login-container label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.login-container input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.login-container button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background: #123456;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.login-container button:hover {
+    background: #1d5685;
+}
+
+.error {
+    color: red;
+    background: #ffeaea;
+    padding: 10px;
+    border-radius: 5px;
+}
+.success {
+    color: green;
+    background: #e8f5e9;
+    padding: 12px;
+    margin: 15px 0;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.course-card {
+    background: white;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.course-card h2 {
+    color: #2c3e50;
+}
+
+.course-card p {
+    margin: 10px 0;
+}
+
+.dashboard-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin: 25px 0;
+}
+
+.dashboard-card {
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    flex: 1;
+    min-width: 180px;
+    text-align: center;
+}
+
+.dashboard-card h3 {
+    color: #2c3e50;
+}
+
+.dashboard-card p {
+    font-size: 30px;
+    font-weight: bold;
+    color: #3498db;
+}
+
+.delete-button {
+    background-color: #c0392b;
+}
+
+.delete-button:hover {
+    background-color: #922b21;
+}
